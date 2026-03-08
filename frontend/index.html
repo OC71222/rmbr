@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>rmbr</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- D3.js -->
+  <script src="https://unpkg.com/d3@7.9.0/dist/d3.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Landing Overlay -->
+  <div id="landing-overlay">
+    <div id="landing-content">
+      <h1 class="landing-title">RMBR</h1>
+      <p class="landing-sub">Shared memory for browser agents</p>
+      <button id="landing-cta">Enter Dashboard</button>
+      <p id="landing-status"></p>
+    </div>
+  </div>
+
+  <!-- Graph Canvas -->
+  <div id="graph">
+    <svg id="graph-svg"></svg>
+  </div>
+
+  <!-- Stats Panel (top-left) -->
+  <div id="stats-panel" class="panel">
+    <div class="stat-row"><span class="stat-label">Domains</span><span id="stat-domains" class="stat-value">0</span></div>
+    <div class="stat-row"><span class="stat-label">Tasks</span><span id="stat-tasks" class="stat-value">0</span></div>
+    <div class="stat-row"><span class="stat-label">Runs</span><span id="stat-runs" class="stat-value">0</span></div>
+    <div class="stat-row"><span class="stat-label">Avg Confidence</span><span id="stat-confidence" class="stat-value">0%</span></div>
+  </div>
+
+  <!-- Detail Panel (right side, hidden by default) -->
+  <div id="detail-panel" class="panel">
+    <button id="detail-close">&times;</button>
+    <h3 id="detail-title"></h3>
+    <p id="detail-domain" class="detail-meta"></p>
+    <div id="detail-confidence-bar-wrap">
+      <div id="detail-confidence-bar"></div>
+    </div>
+    <p id="detail-confidence-text" class="detail-meta"></p>
+    <p id="detail-runs" class="detail-meta"></p>
+    <div id="detail-actions"></div>
+    <div id="detail-traces"></div>
+  </div>
+
+  <!-- Branding (bottom-left) -->
+  <div id="branding">
+    <span class="brand-name">RMBR</span>
+    <span class="brand-sub">shared agent memory</span>
+  </div>
+
+  <!-- Demo Controls (bottom-right) -->
+  <div id="demo-controls" class="panel">
+    <button id="btn-simulate">Simulate Run</button>
+    <button id="btn-reset-zoom">Reset View</button>
+    <label id="auto-label"><input type="checkbox" id="chk-auto" /> Auto</label>
+  </div>
+
+  <!-- Ask Bar (top-right) -->
+  <div id="ask-bar">
+    <input id="ask-input" type="text" placeholder="Ask about the knowledge graph..." />
+    <div id="ask-bar-pulse"></div>
+  </div>
+
+  <!-- Chat Modal -->
+  <div id="chat-backdrop" class="hidden">
+    <canvas id="warp-canvas"></canvas>
+    <div id="chat-modal">
+      <div id="chat-header">
+        <span>rmbr Insights</span>
+        <button id="chat-close">&times;</button>
+      </div>
+      <div id="chat-messages"></div>
+      <div id="chat-input-row">
+        <input id="chat-input" type="text" placeholder="Ask a question..." />
+        <button id="chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Noise overlay -->
+  <div id="noise-overlay"></div>
+
+  <script src="app.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>

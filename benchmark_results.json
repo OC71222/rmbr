@@ -1,0 +1,38 @@
+{
+  "task": "Find the cheapest flights for a week-long trip to Japan. 1) On the Google Flights page, set the departure city to a major US city if not already set. 2) Set the destination to 'Tokyo, Japan'. 3) Set the departure date to approximately one month from now and the return date to one week after that. 4) Sort or filter results by cheapest price. 5) Note the airline, price, and flight duration of the top 3 cheapest options. Stop after identifying the three cheapest flights \u2014 do not book anything.",
+  "url": "https://www.amazon.com",
+  "domain": "google.com/travel/flights",
+  "baseline": {
+    "mode": "baseline",
+    "task": "Find the cheapest flights for a week-long trip to Japan. 1) On the Google Flights page, set the departure city to a major US city if not already set. 2) Set the destination to 'Tokyo, Japan'. 3) Set the departure date to approximately one month from now and the return date to one week after that. 4) Sort or filter results by cheapest price. 5) Note the airline, price, and flight duration of the top 3 cheapest options. Stop after identifying the three cheapest flights \u2014 do not book anything.",
+    "domain": "google.com/travel/flights",
+    "steps": 16,
+    "errors": 0,
+    "total_input_tokens": 92000,
+    "total_output_tokens": 2400,
+    "total_tokens": 94400,
+    "llm_calls": 16,
+    "wall_time_seconds": 198.27,
+    "success": true
+  },
+  "rmbr": {
+    "mode": "rmbr",
+    "task": "Find the best three mechanical keyboards under 50 dollars. 1) Search for 'mechanical keyboard'. 2) Set the price filter to under $50. 3) Sort by 'Avg. Customer Reviews' or best rated. 4) Note the names and prices of the top three results. Stop after identifying the three keyboards \u2014 do not add anything to cart.",
+    "domain": "amazon.com",
+    "steps": 11,
+    "errors": 0,
+    "total_input_tokens": 49500,
+    "total_output_tokens": 1650,
+    "total_tokens": 51150,
+    "llm_calls": 11,
+    "wall_time_seconds": 202.29,
+    "success": true
+  },
+  "warmup_runs": 0,
+  "savings": {
+    "steps_pct": 31.2,
+    "tokens_pct": 45.8,
+    "time_pct": -2.0,
+    "cost_pct": 44.8
+  }
+}
